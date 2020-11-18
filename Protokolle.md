@@ -2,3 +2,4 @@
 
 * [04.11.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-04.11.20) - (Katja)
 * [11.11.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-11.11.20) - (Leon)
+* [18.11.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-18.11.20) - (André)
