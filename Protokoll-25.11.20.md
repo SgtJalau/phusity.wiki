@@ -14,7 +14,7 @@ Hat sich mit Low Poly Geschichten beschäftigt. Dabei hat er 2 grobe Entwürfe f
 1. Ist eher klein
 2. hat „normalere“ Proportionen
 
-**=> Abstimmung weiter unten**
+**=> Abstimmung weiter unten bzw. [hier](https://github.com/SgtJalau/phusity/wiki/Protokoll-25.11.20#abstimmungen)**
 
 Für die nächste Woche möchte er die Charaktere riggen. 
 
@@ -79,7 +79,7 @@ Dungeon Fähigkeiten:
 
 Frage: Sind die einzelnen Abschnitte unabhängig voneinander (Eher Open World oder sind die Abschnitte Level)? Ist die Umgebung des Tempels auch schon Teil der Prüfung, um z.B. Zugang zum Tempel zu erlangen?
 
-**=> Abstimmung zur 1. Frage weiter unten**
+**=> Abstimmung zur 1. Frage weiter unten bzw. [hier](https://github.com/SgtJalau/phusity/wiki/Protokoll-25.11.20#abstimmungen)**
 
 ### Leon: 
 Pendel: z.B.: Abrissbirne
@@ -105,7 +105,7 @@ Dash, um auch zwischen den Tempeln Abwechslung im Player Movement zu haben. Umwe
 ### Marco: 
 Hat 4 verschiedene Turm Ideen vorgestellt.
 
-**=> Abstimmung weiter unten**
+**=> Abstimmung weiter unten bzw. [hier](https://github.com/SgtJalau/phusity/wiki/Protokoll-25.11.20#abstimmungen)**
 
 ### Maurice: 
 Hat Bounce und Sticky Pads gemacht. 
