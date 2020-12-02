@@ -22,7 +22,7 @@
 * Eingang als Ausgang nutzen und was freischalten
 * Für jeden geschafften Teil im Tempel wird Platform hochgehoben → Bossraum wird immer erreichbarer
 * Jump n Run Raum, Tornados die Würfel an Sticky Pads werfen → baut sich selber Jump n Run (JnR)
-** Weg selbst bauen auch mit Bouncy Pads, Level nicht so leicht erschließbar
+* Weg selbst bauen auch mit Bouncy Pads, Level nicht so leicht erschließbar
 * Wind kommt aus zeitweise aus Schacht und schubst runter bei JnR
 * Bodenrätsel mit Platten, muss über richtige Platten gehen, bei falscher Platte wird man hochgeworfen und in Falle geworfen; Manche Platten wackeln damit man Weg teilweise kennt
 * Überdimensionale Kugelbahn, drei Farben für Kugeln und Bahnen, muss an richtige enden bringen, gibt punkte wo man Tornado nutzen muss um Kugeln richtig zu lenken anzuheben, graue Kugeln die Lücken füllen
@@ -60,7 +60,7 @@
 * Sich selbst ans Seil hängen durch binden der Kamera
 * Auto Aim für Hooktargets ?
 * Länge ist immer die mit der das Seil erstellt wird
-**zu überlegen, ob dynamisches Seil mit einem Mesh oder mehreren Zylinderelementen
+* zu überlegen, ob dynamisches Seil mit einem Mesh oder mehreren Zylinderelementen
 
 ### Kristina
 * Wasserlevel
@@ -98,9 +98,9 @@
 ### André
 * Arbeit an Magnetscript
 * Implementierung verschiedener Magnetarten,
-** Metall was nur angezogen wird
-** Elektromagnet mit verschiedenen Magnetstärken und Ein-/Ausschalten
-** permanent Magnete
+* Metall was nur angezogen wird
+* Elektromagnet mit verschiedenen Magnetstärken und Ein-/Ausschalten
+* permanent Magnete
 
 ### Alex
 * Skizze für grobe Gebietseinteilung
