@@ -60,7 +60,7 @@
 * Sich selbst ans Seil hängen durch binden der Kamera
 * Auto Aim für Hooktargets ?
 * Länge ist immer die mit der das Seil erstellt wird
-** zu überlegen, ob dynamisches Seil mit einem Mesh oder mehreren Zylinderelementen
+**zu überlegen, ob dynamisches Seil mit einem Mesh oder mehreren Zylinderelementen
 
 ### Kristina
 * Wasserlevel
