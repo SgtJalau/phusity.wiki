@@ -15,7 +15,7 @@ Soundeffekte
 Drei Beispiele für Level Complete Sound
 Zwei Startsignale / Allgemeine Startsounds
 
-Maurice
+### Maurice
 Wind Tempel Design und Wind Fähigkeiten
 Tornado den man an vorgegebene Stellen erschaffen kann, kann in Tornado rein um danach zu gleiten
 Wind Tempel: großer Wirbelsturm der einen anhebt auf den Lufttempel
@@ -31,13 +31,13 @@ Implementierung von verschiebenden Plattformen, die vorgegebene Richtungen bekom
 Geplante Funktion, dass Rigidbodys/Player sich mitbewegen mit Parenting oder Script
 noch Pausenfunktion einfügen
 
-Marco
+### Marco
 Mit Design des Feuer Tempel beschäftigt
 Modellierung von Vulkan mit Lava See und mittiger Plattform
 Lavaquellen an den Seiten
 Tempel an Ikonographie binden, bspw. Phoenix einbinden, Tier bewegt sich während des Levels (Referenz: Zelda Tempel dreht sich, durch Rolle von Tier)
 
-Leon
+### Leon
 Zeichnung zu Rätselräumen
 Diamantförmigen (rote) Magnetsteine, Statisch kann Magnetismus ändern 
 Blaue Kästen (dynamisch) kann nur durch Magnetismus bewegt werden 
@@ -51,7 +51,7 @@ Endraum neben Eingang → Abgeschlossen
 Zuerst Schalterrätsel dann Stein rüber schieben (brauch noch Kiste von Etage darüber, die man runter schubst), dann Rätsel mit binden des Seils unten, dann Wage (soll in oberen Stock und nutzt Abrissbirne damit Magnetsteine runter fallen) dann Steinrätsel, zuletzt Schaukel/Pendel dann Endraum mit Fähigkeitserlangen
 Räume sollten Reset-Button haben
 
-Jonas
+### Jonas
 Verbinden statischer Elemente führt zu statischen Seil, um bspw. Tal zu überqueren
 Kann nicht durch Sachen durch verbinden (noch Bug)
 Hook Position/Verbindungspunkt an dynamischen Objekt
@@ -62,7 +62,7 @@ Auto Aim für Hooktargets ?
 Länge ist immer die mit der das Seil erstellt wird
 zu überlegen, ob dynamisches Seil mit einem Mesh oder mehreren Zylinderelementen
 
-Kristina
+### Kristina
 Wasserlevel
 Zutritt in einem Wasserfall, muss zuvor Jump n Run machen um Zugang zu gewähren
 Level in Höhle (Eis-/Tropfsteinhöhle)
@@ -73,7 +73,7 @@ Danach See in Höhle, überquerbar durch schaffen des ersten Levels, durch Erdbe
 Am Ende Brunnenrätsel, 3 Ebenen mit Wasser und muss Wasser richtig verteilen dass auf einer Ebene viel Wasser ist, vielleicht noch einfrieren
 Tür öffnet sich und man kommt auf anderer Seite raus
 
-Helena
+### Helena
 Erdtempel, innere Design als Mine, passt zu Steinen und Magneten
 Hohe Decken und Schluchten
 Modellierung von überirdischem Stonehenge
@@ -82,29 +82,28 @@ Hohler Baum, der Portal o.ä. hat mit dem man in die Mine kommt
 Oder Berg mit Eingang zur Mine
 geht in Lore rein bei bspw. Stonehenge und beginnt Reise, danach Levelbeginn und Ausgang dann beim Baum durch Magie
 
-Erik 
+### Erik 
 Lightshaft mit schwebenden Partikeln
 Effekt beim gehen
 
-Bene
+### Bene
 Dash implementiert
 Recherche über Fluidsimulation
 Implementierung von State based Funktionen bezüglich des Movements
 
-Arvid
+### Arvid
 Recherche bezüglich Pearl Effekt
 Probleme, da viel mit Universal Pipeline gearbeitet wird und nicht HD
 Testen mit Post Processing
 
-
-André
+### André
 Arbeit an Magnetscript
 Implementierung verschiedener Magnetarten,
 Metall was nur angezogen wird
 Elektromagnet mit verschiedenen Magnetstärken und Ein-/Ausschalten
 permanent Magnete
 
-Alex
+### Alex
 Skizze für grobe Gebietseinteilung
 Drehung der Schwerkraft beim Erdlevel
 Schmaler, hoher Windturm, teils outdoor teils indoor
@@ -113,19 +112,19 @@ Bewegen zwischen Inseln mit Eiszauber, möglicher Weise Umgebungsrätsel
 Vegetation kann Variabel sein, Rosenblätter, verschiedene Bäume
 Charakter Texturierung des ausgewählten Modell
 
-Allgemeines bezüglich des Spiels
+### Allgemeines bezüglich des Spiels
 Abstimmen der Bewegunsfunktionen durch deltaTime, nicht Frames
 Grundfähigkeiten (Schieben, Springen, Pendel, Dash) 
 In Tempel kann nur eine Elementfähigkeit nutzen, nur im Endturm alle oder im offenen
 
-Kommentar zu Wasser
+### Kommentar zu Wasser
 Kann kein Wasser erzeugen, nur Wasser einfrieren
 Bereiche einfrieren Behandlung als Terrain
 Vielleicht Wasser das Objekte verdrängt
 dynamische Objekte werden im Wasser mitgezogen
 
 
-Zu klären untereinander
+### Zu klären untereinander
  Soll es versteckte Münzen geben
  Game Mechaniken
  Klarheiten für Künstler, was zu modellieren
