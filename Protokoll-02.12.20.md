@@ -1,15 +1,15 @@
 # 02.12.2020 - Erik
 
+## Fortschritt von allen wird vorgestellt:
 
+### Yannik 
+* Mit Feuertempeldesign beschäftigt
+* Wasser erhitzt für Turbinenenantrieb oder an Decke abkühlt und oder abtropft
+* Metall erhitzen/schmelzen, Hindernisse aus Eis
+* Umwelt um Tempel unangenehm, nimmt Schaden, schwerere Zeit, Weg zum Tempel aber einfacher mit anderen Fähigkeiten wie Luft und Wasser
+* Feuertempel im Vulkan
 
-Yannik 
-Mit Feuertempeldesign beschäftigt
-Wasser erhitzt für Turbinenenantrieb oder an Decke abkühlt und oder abtropft
-Metall erhitzen/schmelzen, Hindernisse aus Eis
-Umwelt um Tempel unangenehm, nimmt Schaden, schwerere Zeit, Weg zum Tempel aber einfacher mit anderen Fähigkeiten wie Luft und Wasser
-Feuertempel im Vulkan
-
-William
+### William
 Overworld Musik mit Demo Clip, Orientierung an Zelda/Mario
 Soundeffekte
 Drei Beispiele für Level Complete Sound
