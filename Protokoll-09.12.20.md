@@ -57,4 +57,4 @@
 
 ## Allgemein:
 ### Maurice:
-* Trello für das Todo Management - [Link](https://trello.com/phusity/)
+* Trello für das ToDo Management - [Link](https://trello.com/phusity/)
