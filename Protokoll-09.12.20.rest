@@ -48,4 +48,4 @@ Programmierer:
 		- Arvid: Ketten/Hookshot
 Allgemein:
 	Maurice:
-		- Trello für das Todo Management
+		- Trello für das Todo Management https://trello.com/phusity/
