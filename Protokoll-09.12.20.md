@@ -1,4 +1,4 @@
-# Protokoll 09.12.2020 - Maurice
+# 09.12.2020 - Maurice
 
 ## Level Designer:
 ### Kristina:
