@@ -12,8 +12,7 @@
     * Gebäude kommt zum Vorschein 
     * Weitere Rätsel lösen
     * Restliches Wasser wird abgelassen
-* Entweder Flächen einfrieren oder direkt Eisblöcke
-  * vorher Ort anzeigen
+* Entweder Flächen einfrieren oder direkt Eisblöcke --> vorher Ort anzeigen
 
 ### Leon:
 * Karte für Reihenfolge + Skizze (siehe Level Design Chat)
