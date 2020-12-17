@@ -3,7 +3,7 @@
 ***
 
 
-# Level Designer
+## Level Designer
 
 ***
 
@@ -67,7 +67,7 @@
 * Alte Funktionen bleiben erhalten  + zusätzlich Funktionen von Rididbody
 * Kollisionen sind deutlich einfacher
 
-### Modellierer
+## Modellierer
 
 ***
 
@@ -110,7 +110,7 @@
 * [Sounds aus dem Internet](https://freesound.org/browse/tags/game-sound/)
 * Schrittsound + Feuersound + „Ding“ (evtl als Wassertropfen) selbst gemacht
 
-### Allgemein
+## Allgemein
 
 ***
 
