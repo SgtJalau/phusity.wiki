@@ -4,7 +4,7 @@ Tutorial: [Cloning an Existing Repository](https://github.com/github-for-unity/U
 
     GitHub for Unity does not have the functionality to clone projects (yet!).
 
-    - Clone the repository (either through command line ["git clone https://github.com/SgtJalau/phusit"] or with GitHub Desktop).
+    - Clone the repository (either through command line ["git clone https://github.com/SgtJalau/phusity"] or with GitHub Desktop).
     - Open the project in Unity.
     - Install GitHub for Unity if it is not already installed.
     - The GitHub plugin should load with all functionality enabled.
