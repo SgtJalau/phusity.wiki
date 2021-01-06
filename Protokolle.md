@@ -7,3 +7,4 @@
 * [02.12.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-02.12.20) - (Erik)
 * [09.12.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-09.12.20) - (Maurice)
 * [16.12.2020](https://github.com/SgtJalau/phusity/wiki/Protokoll-16.12.20) - (Helena)
+* [06.01.2021](https://github.com/SgtJalau/phusity/wiki/Protokoll-06.01.21) - (Kristina)
