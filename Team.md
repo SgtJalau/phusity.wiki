@@ -13,7 +13,7 @@ Das phusity-Team besteht aus:
 * Marco
 * Maurice
 * Max
-* Willima
+* William
 * Yannik
 
 ## Einteilung
@@ -38,7 +38,7 @@ Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegeben
     * 3D Modelling
     * Animations
   * Arvid
-    * Wiki-Management
+    * Wiki Management
     * UI
   * Erik
     * Special Effects
