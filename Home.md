@@ -9,3 +9,4 @@ Die wöchentlichen Treffen finden **Mittwochs** in Discord auf dem **CG-Labor** 
 * [Trello Projekt](https://trello.com/phusity/)
 * [Unity Download](https://unity3d.com/de/get-unity/download) - Version: **2019.4.13f1**
 * GitHub for Unity & Repository Link: Siehe [Setup](https://github.com/SgtJalau/phusity/wiki/Setup#github-for-unity)
+* [Blender Download](https://www.blender.org/download/)
