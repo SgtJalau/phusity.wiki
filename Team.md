@@ -18,6 +18,8 @@ Das phusity-Team besteht aus:
 
 ## Einteilung
 Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegebenfalls mit weiteren Aufgabenbereichen beauftragt:
+* Max
+  * Team Leader
 * **Programmierer** - bestehend aus:
   * André
   * Bene
