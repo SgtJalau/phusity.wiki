@@ -110,7 +110,7 @@
 
 ## Sonstiges:
 * Luftwiderstand für den Spieler, wenn die „Vorwärts“-Taste nicht mehr gedrückt wird, damit dieser in der Luft abgebremst wird
-* Weitere Hilfe für das Tutorial Level:
+* Weitere Hilfe für das Tutorial-Level:
   * Helena
   * Jonas
   * Maurice
