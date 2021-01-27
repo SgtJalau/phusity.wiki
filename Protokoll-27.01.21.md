@@ -1,70 +1,76 @@
 # 27.01.2021 – Alex
 
-### Alex 
+## Allgmein:
+### Alex:
 * Tutorial Level: Felsen und Dekoration eingefügt
 * ToDo: Level fertig und Collider definieren und in Unity übertragen
 
-### William
+### William:
 * Footsteps-Sounds einzeln
 * Wassertempel-Musik fertig
 * Pendel-Sounds zu Schwingung und Aufschlag
 * ToDo: Sound für Balancieren auf seil
 
-### André
+### André:
 * Aura um Magnete
 * Todo: 2 Farben für abstoßen/anziehen und Sounds in Tutorial einbinden
 
-### Arvid
+### Arvid:
 * Controls-Menu weitergearbeitet
 * Keybindings editierbar
 
-### Bene
+### Bene:
 * An Wände springen ohne Hängen zu bleiben
 * begehbare Stufen/Rampen eingeführ
 
-### Erik
+### Erik:
 * VFX importiert und Shader anpassen
 * Dash-Effekt
 
-### Helena
+### Helena:
 * Waage für Erd-Tempel
 * ToDo: an Level anpassen
 
-### Kristina
+### Kristina:
 * Wassertempel-Level weiter ausgearbeitet
 
-### Leon
+### Leon:
 * Erdtempel-Level in einzelteile unterteilt und weiter ausgebaut
 * ToDo: Magnete einbauen
 
-### Marco
+### Marco:
 * Weiterarbeit an Teleport-Schrein
 * Turbinen für Feuerlevel
 * ToDo: Aushelfen Tutorial-Level
 
-### Maurice
+### Maurice:
 * Rätsel für Wind Tempel
 * animierte Wasseroberfläche
 * ToDo: Teleport Script
 	
-### Yannik
-* Feuertempel: Puzzle-entwurf
+### Yannik:
+* Feuertempel: Puzzle-Entwurf
 
-### Tutorial beteiligte:
-* Maurice: Code
-* Alex: Level
-* Kristina: Level Design/Testing
-* Marco: Verbesserung Altar
-* Erik: VFX
+## Tutorial Beteiligte:
+* **Alex:** Level
+* **André:** Sounds Implementierung
+* **Erik:** VFX
+* **Kristina:** Level Design/Testing
+* **Marco:** Verbesserung Altar
+* **Maurice:** Code
+* **William:** Sounds Erstellung
 
-### weiterer Zeitplan:
-* Ende Januar: Tutorial
-* Ende Februar: 3 weitere Tempel (in 3 Gruppen)
-* Ende März: letzter Tempel + Turm
-* (Ende April: Polish - wer noch Zeit hat)
-* im April: Kolloquium
-* Endtermin: vorerst März
 
-### Allgemeines ToDo
+## Weiterer Zeitplan:
+Siehe auch [Zeitplan](https://github.com/SgtJalau/phusity/wiki/Zeitplan)!
+* **Ende Januar:** Tutorial
+* **Ende Februar:** 3 weitere Tempel (in 3 Gruppen)
+* **Ende März:** letzter Tempel + Turm
+* **Ende April:** Polish - wer noch Zeit hat
+* **Im April:** Kolloquium
+* **Endtermin**: vorerst März
+
+## Allgemeines ToDo:
 * Allgemeine Sprungparameter definieren
-* Entscheiden wer einfache Laufanimation für Charakter macht. Katja? Bene?
+* Entscheiden, wer einfache Laufanimation für Charakter macht
+  * **Katja** oder **Bene**?
