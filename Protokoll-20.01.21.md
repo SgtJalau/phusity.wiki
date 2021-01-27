@@ -1,4 +1,4 @@
-# Protokoll 20.01.2021 – Arvid
+# 20.01.2021 – Arvid
 
 ## Künstler:
 * Teamarbeit am Tutorial-Level
