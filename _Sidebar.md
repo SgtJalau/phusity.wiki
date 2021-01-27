@@ -1,5 +1,5 @@
 * [Home](https://github.com/SgtJalau/phusity/wiki)
 * [Team](https://github.com/SgtJalau/phusity/wiki/Team)
+* [Zeitplan](https://github.com/SgtJalau/phusity/wiki/Zeitplan)
 * [Protokolle](https://github.com/SgtJalau/phusity/wiki/Protokolle)
 * [Setup](https://github.com/SgtJalau/phusity/wiki/Setup)
-* [Zeitplan](https://github.com/SgtJalau/phusity/wiki/Zeitplan)
