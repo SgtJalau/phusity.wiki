@@ -48,8 +48,8 @@ Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegeben
     * 3D Modelling
   * Katja
     * 3D Modelling
-    * Story/Text
   * Marco
     * 3D Modelling
+    * Story/Text
   * William
     * Sound/Music
