@@ -1,6 +1,6 @@
 # 27.01.2021 – Alex
 
-## Allgmein:
+## Allgemein:
 ### Alex:
 * Tutorial Level: Felsen und Dekoration eingefügt
 * ToDo: Level fertig und Collider definieren und in Unity übertragen
@@ -59,7 +59,6 @@
 * **Marco:** Verbesserung Altar
 * **Maurice:** Code
 * **William:** Sounds Erstellung
-
 
 ## Weiterer Zeitplan:
 Siehe auch [Zeitplan](https://github.com/SgtJalau/phusity/wiki/Zeitplan)!
