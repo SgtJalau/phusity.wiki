@@ -52,7 +52,7 @@
 ### Alex & Kristina:
 * Grober Entwurf für den Wassertempel ausgearbeitet
 * Wasser verdeckt erst den Wassertempel (Nur kleine "Insel" sichtbar, um Rätsel zu triggern)
-* mehrere Rätsel nötig, um den Wassertempel freizuschalten
+* mehrere Rätsel/Aktionen? nötig, um den Wassertempel freizuschalten
 
 ### William:
 * ist an der Feuertempel Musik dran
