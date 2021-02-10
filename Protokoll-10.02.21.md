@@ -54,6 +54,9 @@
 * Wasser verdeckt erst den Wassertempel (Nur kleine "Insel" sichtbar, um Rätsel zu triggern)
 * Mehrere Rätsel/Aktionen sind nötig, um den Wassertempel freizuschalten
 
+### Arvid:
+* Hat das Scaling im Main Menu fertig gestellt
+
 ### William:
 * Ist an der Feuertempel Musik dran
 
