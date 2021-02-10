@@ -53,3 +53,17 @@ Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegeben
     * Story/Text
   * William
     * Sound/Music
+
+### Februar
+Für die Arbeiten am Projekt im Februar wurde für die Fertigstellung von drei Tempeln drei Teams bestimmt - bestehend aus:
+* **Feuertempel**
+  * Jonas
+  * Marco
+  * Yannik
+* **Erdtempel**
+  * Leon
+  * Helena
+* **Windtempel**
+  * Maurice
+  * André
+  * Katja
