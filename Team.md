@@ -22,6 +22,7 @@ Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegeben
   * Team Leader
 * **Programmierer** - bestehend aus:
   * André
+    * Post Processing
   * Bene
     * Player Controls
   * Jonas
@@ -44,6 +45,7 @@ Für die Entwicklung des Spiels wurde das Team in Gruppen eingeteilt und gegeben
     * UI
   * Erik
     * Special Effects
+    * Post Processing
   * Helena
     * 3D Modelling
   * Katja
