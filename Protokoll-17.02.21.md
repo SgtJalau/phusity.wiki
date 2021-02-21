@@ -29,5 +29,6 @@ Protokoll
 ### Wasser Tempel
 -	Oberstes Geschoss des Tempels ist in Blender fertig modelliert
 -	Mögliche Wassermodellierung (eventuell interaktiv) wurde diskutiert
-Github Desktop wird global aus dem Projekt entfernt
+### General Stuff
+- Github Desktop wird global aus dem Projekt entfernt
 
