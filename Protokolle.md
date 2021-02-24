@@ -14,3 +14,4 @@
 * [03.02.2021](https://github.com/SgtJalau/phusity/wiki/Protokoll-03.02.21) - (Jonas)
 * [10.02.2021](https://github.com/SgtJalau/phusity/wiki/Protokoll-10.02.21) - (William)
 * [17.02.2021](https://github.com/SgtJalau/phusity/wiki/Protokoll-17.02.21) - (Bene)
+* [24.02.2021](https://github.com/SgtJalau/phusity/wiki/Protokoll-24.02.21) - (Leon)
